@@ -8,8 +8,8 @@ a 30-second lid so trapped steam lifts the stack tall and tender.
 import os
 
 LINE = (
-    "Mix 250g flour to 300ml buttermilk (5:6), 2 tsp baking powder, "
-    "½ tsp soda, 2 tbsp sugar, ½ tsp salt, 1 egg, 30g butter; stir 8x, "
+    "Mix 250g flour to 300ml buttermilk (5:6), 10g baking powder, "
+    "½ tsp soda, 25g sugar, 3g salt, 1 egg, 30g melted butter; stir 8x, "
     "rest 10 min, med-low, lid 30 sec, flip when bubbles stay open, 1 min."
 )
 
